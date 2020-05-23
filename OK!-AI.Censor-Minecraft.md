@@ -1,4 +1,4 @@
-Po instalacji wtyczki w folderze ``./plugins/SklepMC/`` wygeneruje się plik ``config.yml``. Należy ustawić wartości zgodnie z poniższymi instrukcjami:
+Po instalacji wtyczki w folderze ``./plugins/AiCensor/`` wygeneruje się plik ``config.yml``. Należy ustawić wartości zgodnie z poniższymi instrukcjami:
 
 ```yaml
 # Klucz prywatny API
