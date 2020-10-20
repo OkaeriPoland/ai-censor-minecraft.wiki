@@ -2,7 +2,7 @@ Po instalacji wtyczki w folderze ``./plugins/AiCensor/`` wygeneruje się plik ``
 
 ```yaml
 # Klucz prywatny API
-token: ""
+token: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
 
 # Ustawienia sprawdzania
 check-chat: true
